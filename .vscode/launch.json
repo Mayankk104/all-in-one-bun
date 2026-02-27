@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "bun",
+            "request": "launch",
+            "name": "common-services",
+            "program": "${workspaceFolder}/packages/common-services/index.ts",
+            "cwd": "${workspaceFolder}/packages/common-services",
+            "runtimeArgs": ["--env-file","${workspaceFolder}/packages/common-services/configs/env/.env"],
+            "watchMode": true
+        }
+    ]
+}
